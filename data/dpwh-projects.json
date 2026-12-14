@@ -3,13 +3,13 @@
   "source_url": "https://transparency.dpwh.gov.ph/",
   "api_source_url": "https://api.dpwh.bettergov.ph/projects",
   "official_api_url": "https://api.transparency.dpwh.gov.ph/projects",
-  "as_of": "2026-12-07",
-  "retrieved_at": "2026-12-07T11:27:09.419Z",
+  "as_of": "2026-12-14",
+  "retrieved_at": "2026-12-14T17:15:41.068Z",
   "scope": {
     "geography": "Camarines Norte",
     "inclusion_rule": "Included when the official DPWH location.province field or contract description contains “Camarines Norte”.",
     "reason": "The description fallback retains Region V-implemented contracts whose province field is regional rather than provincial.",
-    "source_records_scanned": 268624,
+    "source_records_scanned": 269000,
     "matched_before_deduplication": 2133,
     "unique_contracts": 2133
   },
